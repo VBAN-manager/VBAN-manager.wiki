@@ -8,3 +8,5 @@
 
 :arrow_forward: for Arch Linux and maybe others systems, you have to replace **www-data** with **http** because Apache is not using the same user name
  * Open your computer's IP with a browser
+
+See: [Known bugs](Known-bugs)
