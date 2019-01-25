@@ -3,7 +3,7 @@
 Another application using your sound at the same time
 ## Possible issue #2
 A **pulseaudio** "classical" server running.
-Just uninstall/disable PA if you don't use it or use a system-wide installation:
+Just uninstall/disable PA if you don't use it or use **a system-wide installation**:
 
 Edit `/etc/systemd/system/pulseaudio.service` and put:
 ```
