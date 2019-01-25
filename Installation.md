@@ -15,6 +15,7 @@
 
    :arrow_forward: If you're not on a Raspberry Pi you may have also to change `User=pi` to your username
 
+ * Execute `systemctl daemon-reload`
  * Open your computer's IP with a browser
 
 See: [Known bugs](Known-bugs)
